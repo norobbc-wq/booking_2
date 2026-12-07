@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07 04:10",
+  "generated_at": "2026-12-07 15:56",
   "outbound": [
     {
       "date": "2026-12-08",
@@ -12,14 +12,14 @@
       "date": "2026-12-12",
       "date_display": "12.12.2026",
       "day": "السبت",
-      "price": null,
-      "flight_no": null
+      "price": 420.0,
+      "flight_no": "SR196"
     },
     {
       "date": "2026-12-15",
       "date_display": "15.12.2026",
       "day": "الثلاثاء",
-      "price": 390.0,
+      "price": 400.0,
       "flight_no": "SR124"
     },
     {
@@ -33,35 +33,35 @@
       "date": "2026-12-22",
       "date_display": "22.12.2026",
       "day": "الثلاثاء",
-      "price": null,
-      "flight_no": null
+      "price": 500.0,
+      "flight_no": "SR124"
     },
     {
       "date": "2026-12-26",
       "date_display": "26.12.2026",
       "day": "السبت",
-      "price": null,
-      "flight_no": null
+      "price": 450.0,
+      "flight_no": "SR196"
     },
     {
       "date": "2026-12-29",
       "date_display": "29.12.2026",
       "day": "الثلاثاء",
-      "price": 280.0,
+      "price": 340.0,
       "flight_no": "SR124"
     },
     {
       "date": "2027-01-02",
       "date_display": "02.01.2027",
       "day": "السبت",
-      "price": 200.0,
+      "price": 220.0,
       "flight_no": "SR196"
     },
     {
       "date": "2027-01-05",
       "date_display": "05.01.2027",
       "day": "الثلاثاء",
-      "price": 190.0,
+      "price": 200.0,
       "flight_no": "SR124"
     },
     {
@@ -180,7 +180,7 @@
       "date": "2027-03-06",
       "date_display": "06.03.2027",
       "day": "السبت",
-      "price": 270.0,
+      "price": 280.0,
       "flight_no": "SR196"
     },
     {
@@ -194,7 +194,7 @@
       "date": "2027-03-13",
       "date_display": "13.03.2027",
       "day": "السبت",
-      "price": 260.0,
+      "price": 270.0,
       "flight_no": "SR196"
     },
     {
@@ -434,7 +434,7 @@
       "date": "2027-01-09",
       "date_display": "09.01.2027",
       "day": "السبت",
-      "price": 420.0,
+      "price": 380.0,
       "flight_no": "SR197"
     },
     {
