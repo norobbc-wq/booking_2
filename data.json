@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14 07:15",
+  "generated_at": "2026-12-15 05:46",
   "outbound": [
     {
       "date": "2026-12-15",
@@ -12,8 +12,8 @@
       "date": "2026-12-19",
       "date_display": "19.12.2026",
       "day": "السبت",
-      "price": null,
-      "flight_no": null
+      "price": 470.0,
+      "flight_no": "SR196"
     },
     {
       "date": "2026-12-22",
@@ -54,7 +54,7 @@
       "date": "2027-01-09",
       "date_display": "09.01.2027",
       "day": "السبت",
-      "price": 220.0,
+      "price": 200.0,
       "flight_no": "SR196"
     },
     {
@@ -364,6 +364,13 @@
       "day": "السبت",
       "price": 250.0,
       "flight_no": "SR196"
+    },
+    {
+      "date": "2027-06-15",
+      "date_display": "15.06.2027",
+      "day": "الثلاثاء",
+      "price": 250.0,
+      "flight_no": "SR124"
     }
   ],
   "inbound": [
@@ -371,36 +378,36 @@
       "date": "2026-12-15",
       "date_display": "15.12.2026",
       "day": "الثلاثاء",
-      "price": 250.0,
-      "flight_no": "SR125"
+      "price": null,
+      "flight_no": null
     },
     {
       "date": "2026-12-19",
       "date_display": "19.12.2026",
       "day": "السبت",
-      "price": 200.0,
+      "price": 170.0,
       "flight_no": "SR197"
     },
     {
       "date": "2026-12-22",
       "date_display": "22.12.2026",
       "day": "الثلاثاء",
-      "price": 200.0,
+      "price": 170.0,
       "flight_no": "SR125"
     },
     {
       "date": "2026-12-26",
       "date_display": "26.12.2026",
       "day": "السبت",
-      "price": 250.0,
+      "price": 200.0,
       "flight_no": "SR197"
     },
     {
       "date": "2026-12-29",
       "date_display": "29.12.2026",
       "day": "الثلاثاء",
-      "price": null,
-      "flight_no": null
+      "price": 250.0,
+      "flight_no": "SR125"
     },
     {
       "date": "2027-01-02",
@@ -420,7 +427,7 @@
       "date": "2027-01-09",
       "date_display": "09.01.2027",
       "day": "السبت",
-      "price": 390.0,
+      "price": 350.0,
       "flight_no": "SR197"
     },
     {
@@ -448,56 +455,56 @@
       "date": "2027-01-23",
       "date_display": "23.01.2027",
       "day": "السبت",
-      "price": 260.0,
+      "price": 240.0,
       "flight_no": "SR197"
     },
     {
       "date": "2027-01-26",
       "date_display": "26.01.2027",
       "day": "الثلاثاء",
-      "price": 240.0,
+      "price": 220.0,
       "flight_no": "SR125"
     },
     {
       "date": "2027-01-30",
       "date_display": "30.01.2027",
       "day": "السبت",
-      "price": 260.0,
+      "price": 240.0,
       "flight_no": "SR197"
     },
     {
       "date": "2027-02-02",
       "date_display": "02.02.2027",
       "day": "الثلاثاء",
-      "price": 240.0,
+      "price": 220.0,
       "flight_no": "SR125"
     },
     {
       "date": "2027-02-06",
       "date_display": "06.02.2027",
       "day": "السبت",
-      "price": 250.0,
+      "price": 220.0,
       "flight_no": "SR197"
     },
     {
       "date": "2027-02-09",
       "date_display": "09.02.2027",
       "day": "الثلاثاء",
-      "price": 240.0,
+      "price": 200.0,
       "flight_no": "SR125"
     },
     {
       "date": "2027-02-13",
       "date_display": "13.02.2027",
       "day": "السبت",
-      "price": 250.0,
+      "price": 220.0,
       "flight_no": "SR197"
     },
     {
       "date": "2027-02-16",
       "date_display": "16.02.2027",
       "day": "الثلاثاء",
-      "price": 240.0,
+      "price": 220.0,
       "flight_no": "SR125"
     },
     {
@@ -511,35 +518,35 @@
       "date": "2027-02-23",
       "date_display": "23.02.2027",
       "day": "الثلاثاء",
-      "price": 240.0,
+      "price": 200.0,
       "flight_no": "SR125"
     },
     {
       "date": "2027-02-27",
       "date_display": "27.02.2027",
       "day": "السبت",
-      "price": 240.0,
+      "price": 220.0,
       "flight_no": "SR197"
     },
     {
       "date": "2027-03-02",
       "date_display": "02.03.2027",
       "day": "الثلاثاء",
-      "price": 240.0,
+      "price": 220.0,
       "flight_no": "SR125"
     },
     {
       "date": "2027-03-06",
       "date_display": "06.03.2027",
       "day": "السبت",
-      "price": 250.0,
+      "price": 220.0,
       "flight_no": "SR197"
     },
     {
       "date": "2027-03-09",
       "date_display": "09.03.2027",
       "day": "الثلاثاء",
-      "price": 250.0,
+      "price": 220.0,
       "flight_no": "SR125"
     },
     {
@@ -553,7 +560,7 @@
       "date": "2027-03-16",
       "date_display": "16.03.2027",
       "day": "الثلاثاء",
-      "price": 260.0,
+      "price": 240.0,
       "flight_no": "SR125"
     },
     {
@@ -730,6 +737,13 @@
       "day": "السبت",
       "price": 250.0,
       "flight_no": "SR197"
+    },
+    {
+      "date": "2027-06-15",
+      "date_display": "15.06.2027",
+      "day": "الثلاثاء",
+      "price": 250.0,
+      "flight_no": "SR125"
     }
   ]
 }
