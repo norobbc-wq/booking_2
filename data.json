@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 17:48",
+  "generated_at": "2026-12-19 22:03",
   "outbound": [
     {
       "date": "2026-12-19",
@@ -385,8 +385,8 @@
       "date": "2026-12-22",
       "date_display": "22.12.2026",
       "day": "الثلاثاء",
-      "price": 170.0,
-      "flight_no": "SR125"
+      "price": null,
+      "flight_no": null
     },
     {
       "date": "2026-12-26",
