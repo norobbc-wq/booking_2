@@ -1,13 +1,6 @@
 {
-  "generated_at": "2026-12-30 00:18",
+  "generated_at": "2026-12-30 06:42",
   "outbound": [
-    {
-      "date": "2026-12-29",
-      "date_display": "29.12.2026",
-      "day": "الثلاثاء",
-      "price": null,
-      "flight_no": null
-    },
     {
       "date": "2027-01-02",
       "date_display": "02.01.2027",
@@ -374,13 +367,6 @@
     }
   ],
   "inbound": [
-    {
-      "date": "2026-12-29",
-      "date_display": "29.12.2026",
-      "day": "الثلاثاء",
-      "price": null,
-      "flight_no": null
-    },
     {
       "date": "2027-01-02",
       "date_display": "02.01.2027",
